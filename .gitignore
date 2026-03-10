@@ -1,0 +1,10 @@
+# Dados gerados
+data/peso.csv
+data/grafico_peso.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
